@@ -1,0 +1,17 @@
+/* Five race-day cards share one readable, viewport-sized layout in every path. */
+body[data-november-addition]{--race-ink:#183c52}
+#homework[data-plan-style="addition-practice"] .simple-homework-day{border:2px solid #a9c4d1;background:#f6fcff}
+#homework[data-plan-style="addition-practice"] .homework-day-art{background:#d9f2fd;border-bottom:4px solid #e9bf53}
+#homework[data-plan-style="addition-practice"] .homework-day-art img{object-fit:cover!important;object-position:52% 55%!important;width:100%!important;height:100%!important;padding:0!important}
+#homework[data-plan-style="addition-practice"] .homework-day-copy{color:#183c52}
+#homework[data-plan-style="addition-practice"] .homework-day-copy b{background:#dceef6;color:#183c52;border-color:#7da6bb}
+#homework[data-plan-style="addition-practice"] .homework-day-copy strong{font-size:clamp(18px,2.1vw,29px)}
+.race-entry-art{display:block;width:100%;height:100%;min-height:0;object-fit:contain}
+#home .stadium-team{display:block!important;min-height:0!important}
+#home .stadium-hero{background:linear-gradient(140deg,#daf2fc,#f3fbff)!important;color:#183c52!important}
+#home .stadium-light-bank,#home .stadium-motion{display:none!important}
+#home .stadium-kicker,#home .stadium-tagline,#home .stadium-copy h1,#home .stadium-copy h1 span{color:#183c52!important;text-shadow:none!important}
+#home .stadium-copy h1{font-size:clamp(26px,4.5vw,58px)!important;line-height:1.12!important}
+#home .stadium-copy h1 strong{font-size:.82em!important;display:block}
+@media(max-width:900px) and (orientation:portrait){#homework[data-plan-style="addition-practice"] .homework-day-copy strong{font-size:21px}}
+@media print{html,body{height:auto!important;overflow:visible!important}#learn{height:180mm!important;break-inside:avoid}.app-header,.lesson-tools,.lesson-footer{display:none!important}}
